@@ -1,0 +1,49 @@
+*{
+    text-align:center;
+}
+h1 {
+    font-size: 40px;
+    color: #283618;
+}
+body {
+    background: #fefae0;
+}
+.bio{
+    font-size: 25px;
+    color: #606c38;
+}
+.sum {
+    color: #bc6c25;
+    font-size: 20px;
+    margin-left:20%;
+    margin-right:20%;
+}
+img {
+    border: #dda15e solid 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: cover;
+    border-radius: 50%;
+    position: sticky;
+}
+h2 {
+    color: #bc6c25;
+}
+h3 {
+    color: #606c38;
+    font-family:Courier New, Courier, monospace;
+    
+}
+.skill {
+    font-family: Calibri;
+    color: #283618;
+}
+a {
+    display: block;
+    bottom: 10px;
+    color: #bc6c25
+}
+a:hover{
+    color: #606c38
+}
